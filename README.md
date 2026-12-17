@@ -135,6 +135,19 @@ Results will be published here once measured. Planned metrics:
 - "Excuse me" is a common phrase and may cause more false triggers than a name.
 - The bell detector is trained on one house bell and will not generalise to other sounds.
 - The on-screen control may behave differently on Windows, macOS and Linux, especially if it is a tray icon. This is still to be checked against current documentation.
+
+## Progress
+
+- [ ] 1. Feasibility: name model separates your name from normal talk
+- [ ] 2. Volume control: lower and restore works on the OS
+- [ ] 3. Speech trigger: VAD, adaptive threshold and state machine pass unit tests
+- [ ] 4. Bell detector
+- [ ] 5. Integration: all triggers work live, with the on-screen on/off control
+- [ ] 6. Evaluation: results table and threshold comparison
+- [ ] 7. Release: demo video and limitations
+
+### Log
+- 2026-12-17: Wrote the README and settled the scope (name, "Excuse me", house bell, loud nearby speech).
  
 ## Licences
  
